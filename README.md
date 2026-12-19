@@ -61,6 +61,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 - [IT-Projects LLC](https://github.com/it-projects-llc) - The GitHub repos of IT-Projects LLC
 - [SaaS Tools](https://github.com/it-projects-llc/odoo-saas-tools) - Repository with System to sale and manage databases.
 - [SaaS Addons](https://github.com/it-projects-llc/saas-addons) - Repository with modules for SaaS Businesses.
+- [Stapleport Collect](https://github.com/ZWJKFLC/odoo-stapleport) - USDT payment provider for USD and EUR orders with a test mode.
 - [Sunpop App Odoo](https://github.com/guohuadeng/app-odoo) - Repository with modules for all versions by sunpop  
 
 ## Tools

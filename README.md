@@ -93,6 +93,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 - CLI
     - [click-odoo](https://github.com/acsone/click-odoo) - Run python scripts in a Odoo environment
     - [click-odoo-contrib](https://github.com/acsone/click-odoo-contrib) - Useful scripts and utility functions, based on click-odoo
+    - [odoo-conf-check](https://github.com/ulonia/odoo-conf-check) - Zero-dependency MIT CLI (PyPI and npm) to size worker and memory limits, test dbfilter regexes, and audit production config files.
 - Linters
     - [pylint-odoo](https://github.com/OCA/pylint-odoo) - Pylint plugin
 

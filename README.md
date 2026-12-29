@@ -126,6 +126,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 - [Oocademy](https://www.oocademy.com/) - Tutorials and documentation
 - [Coding Dodo](https://codingdodo.com/) - Tutorials, heavy focus on JavaScript and OWL
 - [Holden Rehg Blog](https://holdenrehg.com/blog) - Holden Rehg Blog in English
+- [XP Solution Blog](https://www.xp-solution.com/blog) - Practical tutorials and configuration guides in Spanish.
 
 ## Youtube Channels
 

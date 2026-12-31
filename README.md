@@ -62,6 +62,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 - [SaaS Tools](https://github.com/it-projects-llc/odoo-saas-tools) - Repository with System to sale and manage databases.
 - [SaaS Addons](https://github.com/it-projects-llc/saas-addons) - Repository with modules for SaaS Businesses.
 - [Sunpop App Odoo](https://github.com/guohuadeng/app-odoo) - Repository with modules for all versions by sunpop  
+- [odoo-go-modules](https://github.com/newone996/odoo-go-modules) - LGPL-3 modules for versions 17 to 20 by Neos Technologies, including two backend themes (Clean and Bold) and mobile app connectors.
 
 ## Tools
 

@@ -96,6 +96,8 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 - Linters
     - [pylint-odoo](https://github.com/OCA/pylint-odoo) - Pylint plugin
 
+- Mobile
+    - [Odoo Go](https://odoo.neos-technologies.co.uk/) - Native Android client (iPhone and iPad coming soon) for versions 17 to 20, Community and Enterprise, with barcode scanning and custom module support.
 - Design
     - [odoo-fa-icons](https://docs.huihoo.com/odoo/training/reference-material/odoo-icon-smart-buttons.pdf) - Icons for buttons
 

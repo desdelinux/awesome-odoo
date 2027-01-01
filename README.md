@@ -158,6 +158,7 @@ Inspired by [awesome-python](https://github.com/vinta/awesome-python).
 - [Odoo Bangla](https://www.youtube.com/channel/UCoVnWNoF0kQbukKqN_DxxfQ) - Bangla channel
 - [Luigys Toro](https://www.youtube.com/channel/UCAoYNRiCdqVGxAbNoiUODRg) - Spanish channel
 - [Nicholas Kosinski](https://www.youtube.com/channel/UCfmxKTk4iO2PSdSVOLKhwBA) - English channel
+- [Neos Technologies](https://www.youtube.com/@neostechnologiesltd) - English channel with short, step-by-step setup guides for versions 17 to 20, recorded on real databases.
 
 ## Courses
 
